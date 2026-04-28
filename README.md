@@ -195,13 +195,6 @@ mvn spring-boot:run
 
 ---
 
-## 👤 Author
-
-**Yuvan Sankar Raj**
-🔗 GitHub: [https://github.com/u1-sankarraj](https://github.com/u1-sankarraj)
-
----
-
 ## ⭐ Support
 
 If you found this useful, consider giving it a ⭐ on GitHub!
